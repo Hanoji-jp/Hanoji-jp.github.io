@@ -14,7 +14,7 @@ Hanoji のポートフォリオサイトです。公開先: https://hanoji-jp.gi
 
 ## よくある変更
 
-- **DRIFT PROJECT の動画を入れる:** `index.html` の `<figure class="d-video">` の中身を、コメントに書いてある `<iframe>` に置き換える。
+- **DRIFT PROJECT の動画を差し替える:** `assets/drift-play.mp4`（動画）と `assets/drift-poster.jpg`（再生前に出る画像）を、同じ名前で置き換える。長さが変わったら、`index.html` の「プレイ動画（1分2秒・音が出ます）」も直す。
 - **メールアドレスを変える:** `index.html` の「連絡先」にある2か所（表示している文字と、ボタンの `mailto:`）を書き換える。
 - **文章を変える:** 新しい漢字を使ったら `tools/subset-fonts.py` を実行し直す。実行しなくても表示は崩れず、足りない字だけ端末のフォントで出る。
 

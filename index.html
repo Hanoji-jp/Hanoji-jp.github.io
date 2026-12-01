@@ -144,11 +144,13 @@
 
           <div class="d-right">
             <figure class="d-video">
-              <!-- 動画ができたら、この figure の中身を
-                   <iframe src="https://www.youtube.com/embed/動画ID" title="DRIFT PROJECT プレイ動画" allowfullscreen></iframe>
-                   に置き換える -->
-              <span class="d-video__play" aria-hidden="true"></span>
-              <figcaption>プレイ動画は準備中です</figcaption>
+              <div class="d-video__frame">
+                <video controls playsinline preload="none" poster="assets/drift-poster.jpg" width="1280" height="720">
+                  <source src="assets/drift-play.mp4" type="video/mp4">
+                  お使いのブラウザでは動画を再生できません。
+                </video>
+              </div>
+              <figcaption>プレイ動画（1分2秒・音が出ます）</figcaption>
             </figure>
             <dl class="d-spec">
               <div><dt>担当</dt><dd>プログラム全般（個人制作）</dd></div>
@@ -158,6 +160,12 @@
             </dl>
           </div>
         </div>
+
+        <ul class="d-shots">
+          <li><figure><img src="assets/drift-smoke.jpg" alt="ピンクの車の後輪から、黒い輪郭線の付いた煙のかたまりが出ている場面" width="960" height="540" loading="lazy" decoding="async"><figcaption>煙は、かたまりの外側にだけ輪郭線が付きます</figcaption></figure></li>
+          <li><figure><img src="assets/drift-run.jpg" alt="峠のコーナーをドリフトする車。景色には色ずれが掛かり、スコアや速度の表示ははっきり読める" width="960" height="540" loading="lazy" decoding="async"><figcaption>色ずれは景色にだけ掛かり、HUD の文字はそのままです</figcaption></figure></li>
+          <li><figure><img src="assets/drift-setup.jpg" alt="コース図と、向き・時間帯・天候の選択肢が並ぶ走行前の設定画面" width="960" height="540" loading="lazy" decoding="async"><figcaption>走る前の設定画面。向き・時間帯・天候を選びます</figcaption></figure></li>
+        </ul>
 
         <h3 class="d-sub">絵づくりで決めたこと</h3>
         <div class="d-windows">
