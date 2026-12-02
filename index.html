@@ -41,7 +41,9 @@
     <a class="chrome__mark" href="#top">Hanoji</a>
     <nav class="chrome__nav" aria-label="ページ内の移動">
       <a href="#drift">作品</a>
+      <a href="#skills">技術</a>
       <a href="#profile">プロフィール</a>
+      <a href="#vision">展望</a>
       <a href="#contact">連絡先</a>
     </nav>
   </header>
@@ -55,12 +57,12 @@
     <!-- ================= トップ ================= -->
     <section class="scene scene--hero" id="top" data-world="shell" data-label="ポートフォリオ">
       <div class="wrap">
-        <p class="hero__role">ゲームプログラマー志望 ／ 描画・演出</p>
+        <p class="hero__role">ゲームプログラマー志望 ／ 挙動・描画</p>
         <h1 class="hero__name" aria-label="Hanoji"><span style="--i:0">H</span><span style="--i:1">a</span><span style="--i:2">n</span><span style="--i:3">o</span><span style="--i:4">j</span><span style="--i:5">i</span></h1>
         <div class="hero__row">
           <div class="hero__copy">
-            <p class="hero__lead"><span>矛盾のない絵で、</span><span>心を動かす。</span></p>
-            <p class="hero__text">煙や光、UI まで、ひとつの世界として食い違わない絵づくりが好きです。DirectX 11 と C++、HLSL で、シェーダーと演出を自分の手で作っています。神戸電子専門学校でゲーム開発を学んでいます。</p>
+            <p class="hero__lead"><span>好きなものを、</span><span>本気で作る。</span></p>
+            <p class="hero__text">好きな走りを再現するために、タイヤ1本の計算から作りました。DirectX 11 と C++、HLSL で、物理から描画まで自分の手で書いています。神戸電子専門学校でゲーム開発を学んでいます。</p>
           </div>
           <ul class="hero__works">
             <li style="--i:0">
@@ -324,6 +326,33 @@
       </div>
     </section>
 
+    <!-- ================= 技術 ================= -->
+    <section class="scene scene--profile" id="skills" data-world="plain" data-label="技術">
+      <div class="wrap">
+        <h2 class="p-title">技術</h2>
+        <div class="p-grid">
+          <div class="p-card">
+            <h3>システム</h3>
+            <ol class="s-list">
+              <li><b>車の物理</b>4輪それぞれのタイヤの力を、エンジン・クラッチ・変速機・デフと一緒に計算。アシストは入力だけを補い、全部切ってもタイヤと荷重だけで走ります。</li>
+              <li><b>壁の当たり</b>車体を向きの付いた箱、壁を線分として扱い、分離軸で食い込みを求めて押し出します。側面に刺さる柱の角でも止まりません。</li>
+              <li><b>マルチプレイ</b>Steam の部屋と P2P 通信で、揃って走り出すドリフトトライアルと観戦。</li>
+              <li><b>エディタと配布</b>ImGui で道とドリフトの〇を引くエディタ。素材を1つの書庫にまとめた配る版と、自動更新。</li>
+            </ol>
+          </div>
+          <div class="p-card">
+            <h3>グラフィックス</h3>
+            <ol class="s-list">
+              <li><b>トゥーンの煙</b>粒をまとめて描き（インスタンシング）、かたまりの外周にだけ輪郭線を引きます。</li>
+              <li><b>空のシェーダー</b>空・太陽・星・雲を、視線の向きから計算して描きます。</li>
+              <li><b>影と光</b>やわらかい影（PCSS）、前照灯の影、背面を押し出す輪郭線。</li>
+              <li><b>画面の加工</b>網点・深度の輪郭線・SSAO など、7種の画面加工を自作。</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= プロフィール ================= -->
     <section class="scene scene--profile" id="profile" data-world="plain" data-label="プロフィール">
       <div class="wrap">
@@ -332,7 +361,7 @@
           <div class="p-bio">
             <p>神戸電子専門学校でゲーム開発を学んでいます。1年の夏に、基本図形だけのゲームを初めて1人で作り切りました。1年のチーム制作「Tactics of Liberty」では UI まわりを担当し、デジタルワークスに出展しました。</p>
             <p>東京ゲームショウに行ったことをきっかけに、ゲーム業界で働くことを本気で目指すようになりました。2年では個人で3本を作り、2日間のゲームジャムにも参加しました。</p>
-            <p>好きなのは、感動する絵づくりと、矛盾のないものづくりです。煙の輪郭、光の向き、UI の色まで、ひとつの世界として食い違わないように作っています。</p>
+            <p>好きなものを、本気で作るのが自分のやり方です。ドリフトが好きだから、思い描いた走りを出すためにタイヤの計算から書き、煙や光、UI まで自分の手で作っています。</p>
             <p class="p-stack">C++ / DirectX 11 / HLSL / ImGui / Git</p>
           </div>
           <div class="p-card">
@@ -347,6 +376,19 @@
             </ol>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ================= 展望 ================= -->
+    <section class="scene scene--profile" id="vision" data-world="plain" data-label="展望">
+      <div class="wrap">
+        <h2 class="p-title">クライアントエンジニアへの展望</h2>
+        <ol class="v-steps">
+          <li><span>STEP 1</span><div>挙動・カメラ・入力を詰めて、「触って気持ちいい」を担当できるエンジニアへ</div></li>
+          <li><span>STEP 2</span><div>物理と描画の両方が分かる強みで、挙動と見た目のずれや処理の重さを、自分で解決できる存在に</div></li>
+          <li><span>STEP 3</span><div>チームの中で「手触りのことはこの人」と頼られる存在に</div></li>
+        </ol>
+        <p class="v-note">ゲームを作るだけでなく、調整用のツールや、設計の整理でもプロジェクトに貢献します。</p>
       </div>
     </section>
 

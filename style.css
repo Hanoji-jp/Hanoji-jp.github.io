@@ -1284,3 +1284,16 @@ p, dd, li { line-break: strict; overflow-wrap: anywhere; }
     transition: none !important;
   }
 }
+
+/* 技術・展望(プロフィールと同じ白と黒と群青) */
+.s-list { margin-top: 14px; }
+.s-list li { padding: 12px 0; border-top: 3px solid #000; font-size: .9375rem; line-height: 1.7; }
+.s-list li b { display: block; font-weight: 900; font-size: 1.0625rem; }
+.v-steps { margin-top: clamp(28px, 5vh, 48px); display: grid; gap: 16px; max-width: 52em; }
+.v-steps li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 18px; align-items: center;
+  padding: 18px 22px; border: 3px solid #000; background: #fff; color: #000; box-shadow: 8px 8px 0 #2b3cf5; font-size: 1.0625rem; line-height: 1.6; }
+.v-steps li span { font-weight: 900; font-size: 1.125rem; }
+.v-note { margin-top: 2em; max-width: 40em; font-size: 1.0625rem; font-weight: 700; }
+@media (max-width: 900px) {
+  .v-steps li { grid-template-columns: minmax(0, 1fr); gap: 6px; box-shadow: 5px 5px 0 #2b3cf5; }
+}
