@@ -1287,8 +1287,8 @@ p, dd, li { line-break: strict; overflow-wrap: anywhere; }
 
 /* 技術・展望(プロフィールと同じ白と黒と群青) */
 .s-list { margin-top: 14px; }
-.s-list li { padding: 12px 0; border-top: 3px solid #000; font-size: .9375rem; line-height: 1.7; }
-.s-list li b { display: block; font-weight: 900; font-size: 1.0625rem; }
+.s-list li { padding: 12px 0; border-top: 3px solid #000; font-size: .875rem; line-height: 1.6; color: #333; }
+.s-list li b { display: block; margin-bottom: .2em; font-weight: 900; font-size: 1.0625rem; color: #000; }
 .v-steps { margin-top: clamp(28px, 5vh, 48px); display: grid; gap: 16px; max-width: 52em; }
 .v-steps li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 18px; align-items: center;
   padding: 18px 22px; border: 3px solid #000; background: #fff; color: #000; box-shadow: 8px 8px 0 #2b3cf5; font-size: 1.0625rem; line-height: 1.6; }
