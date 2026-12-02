@@ -1297,3 +1297,6 @@ p, dd, li { line-break: strict; overflow-wrap: anywhere; }
 @media (max-width: 900px) {
   .v-steps li { grid-template-columns: minmax(0, 1fr); gap: 6px; box-shadow: 5px 5px 0 #2b3cf5; }
 }
+.s-fig { margin-top: 14px; }
+.s-fig img { display: block; width: 100%; height: auto; border: 3px solid #000; }
+.s-fig figcaption { margin-top: 6px; font-size: .8125rem; color: #333; }
